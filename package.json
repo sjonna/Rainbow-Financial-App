@@ -1,0 +1,17 @@
+{
+  "name": "rainbow-school-software",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rainbow Concept School cloud web application",
+  "main": "server.js",
+  "scripts": {
+    "check": "node --check server.js && node --check app.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodemailer": "^8.0.10"
+  }
+}
